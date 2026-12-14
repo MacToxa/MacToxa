@@ -1,6 +1,6 @@
 Modded Minecraft enjoyer
 
-Learning Python
+Learning web development while working on Python projects
 
 Interested in cybersecurity, systems programming, and embedded
 
